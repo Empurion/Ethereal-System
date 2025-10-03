@@ -1,5 +1,5 @@
 > [!WARNING]
-> * This is a public repository and does not contain the full source of the project. 
+> * This is a public repository and does not contain the full source of the project but only the framework. 
 > * **The Ethereal-System code is original, human-written, and have been developed, rigorously tested and verified by the Ethereal-Network team (Empurion).**
 > * Documentation was crafted using an AI assistant for improved clarity, structure, and professional presentation.
 > * We are committed to transparency. AI was utilized solely as a tool to generate clear and accessible documentation, not for writing the functional codebase.
