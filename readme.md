@@ -10,8 +10,6 @@
 **Version:** 1.0.0
 **Author:** Ethereal-Network
 
-[repository](https://git.empurion.net/Empurion/Ethereal-System/)
-
 **Description:**
 
 Ethereal-System is a modular, event-driven **Node.js/Docker ecosystem** designed to run highly scalable and resilient applications. 
