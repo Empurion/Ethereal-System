@@ -3,6 +3,8 @@
 >
 > **The Ethereal-System code is original, human-written, and have been developed, rigorously tested and verified by the Ethereal-Network team (Empurion).**
 >
+> This is a public repository and does not contain the full code of the project. 
+>
 > We are committed to transparency. AI was utilized solely as a tool to generate clear and accessible documentation, not for writing the functional codebase.
 
 
