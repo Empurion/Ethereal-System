@@ -1,5 +1,5 @@
 module.exports = {
-    name: "Button 01 - Living room - ShellyI4",
+    name: "ShellyI4",
     state: {
         socket: null,
         status: `Offline`,
