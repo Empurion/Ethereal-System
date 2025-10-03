@@ -1,6 +1,6 @@
 > [!WARNING]
 > * This is a framework and does not contain a full working source, it requires modules to be fully functional. 
-> * **The Ethereal-System code is original, human-written, and has been tested and optimized over a wide set of iterations and refactors.** I've updated the logic and structure to fit my personal taste
+> * **The Ethereal-System code is original, human-written, and has been tested and optimized over a wide set of iterations and refactors.** I've designed the logic and structure to fit my personal taste
 > * Documentation was crafted using an AI assistant for improved clarity, structure, and professional presentation.
 > * I am committed to transparency. AI was utilized solely as a tool to generate clear and accessible documentation, not for writing the functional codebase or logic.
 
