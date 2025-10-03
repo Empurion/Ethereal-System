@@ -12,7 +12,7 @@ Key features include **runtime state management**, scheduled loops, and **dynami
 ---
 
 
-> ## 🛑 ALERT: IMPORTANT DOCUMENTATION & CODE ORIGIN
+> 🛑 ALERT: IMPORTANT DOCUMENTATION & CODE ORIGIN
 >
 > | Document Component | Origin | Note |
 > | :--- | :--- | :--- |
