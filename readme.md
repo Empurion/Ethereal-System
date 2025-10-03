@@ -22,7 +22,6 @@ Key features include **runtime state management**, scheduled loops, and **dynami
 
 * [Overview](#overview)
 * [How It Works](#how-it-works)
-* [Ethereal-System Modules](#ethereal-system-modules)
 * [Applications & Events](#applications--events)
 * [Running Core & Nodes](#running-core--nodes)
 * [Internal Event System](#internal-event-system)
@@ -33,8 +32,6 @@ Key features include **runtime state management**, scheduled loops, and **dynami
 * [Folder Structure](#folder-structure)
 * [Logging](#logging)
 * [Docker Deployment](#docker-deployment)
-* [Contributing](#contributing)
-* [License](#license)
 
 ---
 
@@ -256,10 +253,3 @@ Ethereal-System is optimized for containerized deployment:
 
 **Workflow:** Edit code on host $\to$ Container detects update (or is restarted) $\to$ Logic reloads automatically.
 
-## Contributing
-
-This is a proprietary system. Contributions are strictly limited to authorized developers within the Ethereal-Network team.
-
-## License
-
-Ethereal-System is protected by a proprietary license for internal use within Ethereal-Network. Unauthorized copying, distribution, or external use is strictly prohibited.
