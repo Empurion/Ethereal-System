@@ -1,0 +1,14 @@
+const TYPE = `Ranks`
+const PREFIX = `RANK`
+module.exports = [
+    require(`./${TYPE}/${PREFIX}000000000000000000000`),
+    require(`./${TYPE}/${PREFIX}000000000000000000001`),
+    require(`./${TYPE}/${PREFIX}000000000000000000002`),
+    require(`./${TYPE}/${PREFIX}000000000000000000003`),
+    require(`./${TYPE}/${PREFIX}000000000000000000004`),
+    require(`./${TYPE}/${PREFIX}000000000000000000005`),
+    require(`./${TYPE}/${PREFIX}000000000000000000006`),
+    require(`./${TYPE}/${PREFIX}000000000000000000007`),
+    require(`./${TYPE}/${PREFIX}000000000000000000008`),
+    require(`./${TYPE}/${PREFIX}000000000000000000009`),
+]
