@@ -1,3 +1,12 @@
+
+> [!WARNING]
+> Documentation was crafted using an AI assistant for improved clarity, structure, and professional presentation.
+>
+> **The Ethereal-System code is original, human-written, and have been developed and rigorously tested and verified by the Ethereal-Network team (Empurion).**
+>
+> We are committed to transparency. AI was utilized solely as a tool to generate clear and accessible documentation, not for writing the functional codebase.
+
+
 # Ethereal-System
 
 **Version:** 1.0.0
@@ -8,23 +17,6 @@ https://git.empurion.net/Empurion/Ethereal-System/releases$0
 Ethereal-System is a modular, event-driven **Node.js/Docker ecosystem** designed to run highly scalable and resilient applications. 
 It provides a **Core** for centralized management and **Nodes** for distributed execution, all communicating via WebSockets. 
 Key features include **runtime state management**, scheduled loops, and **dynamic module and event reloading** via container volume binding, ensuring rapid development, **scalability, flexibility, and easy deployment**.
-
----
-
-
-> 🛑 ALERT: IMPORTANT DOCUMENTATION & CODE ORIGIN
->
-> | Document Component | Origin | Note |
-> | :--- | :--- | :--- |
-> | **Project Documentation** | **AI-Generated** (Large Language Model) | This overview and descriptive text were crafted using an AI assistant for clarity and professional presentation. |
-> | **Source Code** | **Human-Developed** | **The Ethereal-System core and node code are original, human-written, and have been developed and rigorously reviewed by the Ethereal-Network team.** |
-
-
-##### ⚠️ IMPORTANT DISCLAIMER: Documentation & Code Origin
-
-
-
-We are committed to transparency. AI was utilized solely as a tool to generate clear and accessible documentation, not for writing the functional codebase.
 
 ---
 
