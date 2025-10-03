@@ -253,3 +253,11 @@ Ethereal-System is optimized for containerized deployment:
 
 **Workflow:** Edit code on host $\to$ Container detects update (or is restarted) $\to$ Logic reloads automatically.
 
+## Contributing
+
+This is a proprietary system. Contributions are strictly limited to authorized developers within the Ethereal-Network team.
+
+## License
+
+Ethereal-System is protected by a proprietary license for internal use within Ethereal-Network. Unauthorized copying, distribution, or external use is strictly prohibited.
+
