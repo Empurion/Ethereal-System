@@ -5,6 +5,16 @@
 
 **Description:**
 Ethereal-System is a modular, event-driven **Node.js/Docker ecosystem** designed to run highly scalable and resilient applications. It provides a **Core** for centralized management and **Nodes** for distributed execution, all communicating via WebSockets. Key features include **runtime state management**, scheduled loops, and **dynamic module and event reloading** via container volume binding, ensuring rapid development, **scalability, flexibility, and easy deployment**.
+---
+
+### ⚠️ IMPORTANT DISCLAIMER: Documentation & Code Origin
+
+| Document Component | Origin | Note |
+| :--- | :--- | :--- |
+| **Project Documentation** | **AI-Generated** (Large Language Model) | This overview and descriptive text were crafted using an AI assistant for clarity and professional presentation. |
+| **Source Code** | **Human-Developed** | **The Ethereal-System core and node code are original, human-written, and have been developed and rigorously reviewed by the Ethereal-Network team.** |
+
+We are committed to transparency. AI was utilized solely as a tool to generate clear and accessible documentation, not for writing the functional codebase.
 
 ---
 
