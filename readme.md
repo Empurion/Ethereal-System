@@ -1,6 +1,6 @@
 > [!WARNING]
 > * This is a public repository and does not contain the full source of the project but only the framework. 
-> * **The Ethereal-System code is original, human-written, and has been tested and optimized over a wide set of interations and refactors.**
+> * **The Ethereal-System code is original, human-written, and has been tested and optimized over a wide set of iterations and refactors.**
 > * Documentation was crafted using an AI assistant for improved clarity, structure, and professional presentation.
 > * We are committed to transparency. AI was utilized solely as a tool to generate clear and accessible documentation, not for writing the functional codebase.
 
