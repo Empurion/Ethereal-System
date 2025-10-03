@@ -1,8 +1,7 @@
-
 > [!WARNING]
 > Documentation was crafted using an AI assistant for improved clarity, structure, and professional presentation.
 >
-> **The Ethereal-System code is original, human-written, and have been developed and rigorously tested and verified by the Ethereal-Network team (Empurion).**
+> **The Ethereal-System code is original, human-written, and have been developed, rigorously tested and verified by the Ethereal-Network team (Empurion).**
 >
 > We are committed to transparency. AI was utilized solely as a tool to generate clear and accessible documentation, not for writing the functional codebase.
 
